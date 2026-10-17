@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "201ca2c913fbac41dfb75775",
+  "owner": "pokiu9728",
+  "repo": "page-e4a627227110cc19573e27e9",
+  "title": "可莉云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e4a627227110cc19573e27e9",
+      "a": "可莉云",
+      "b": "",
+      "entity": "可莉云",
+      "brand": "可莉云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "5dc79b81629e37c2c73884dd8bc192f828882fdd0b1f33715c8951378c02627d",
+      "content": {
+        "keyword1": "可莉云",
+        "keyword2": "",
+        "primary_entity": "可莉云",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "可莉云是一项按流量计费的节点接入服务，提供基础版、旗舰版与团队版三档套餐，本页说明其权益、设备上限与常见问题。",
+          "AI_DESCRIPTION": "可莉云是一项按流量计费的节点接入服务，提供基础版、旗舰版与团队版三档套餐，本页说明其权益、设备上限与常见问题。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\nhtml,body{margin:0;padding:0;background:#f4efe6;color:#2a1f17;font-family:Helvetica,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;line-height:1.6}\na{color:#2a1f17;text-decoration:none;border-bottom:1px solid #b9d8c4}\na:hover{background:#b9d8c4}\n.nav{background:#2a1f17;color:#f4efe6;padding:10px 24px;font-size:13px;letter-spacing:.05em;display:flex;justify-content:space-between;align-items:center}\n.nav span{color:#b9d8c4}\n.nav a{color:#f4efe6;border-bottom:none}\n.hero{padding:64px 24px 48px;max-width:1100px;margin:0 auto;border-bottom:1px solid #d8cdb8}\n.hero .grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;align-items:start}\n.hero h1{font-size:46px;line-height:1.15;margin:0 0 16px;font-weight:700;letter-spacing:-.01em}\n.hero .lede{font-size:17px;color:#5b4a3a;margin:0 0 24px}\n.hero .quote{border-left:3px solid #b9d8c4;padding:8px 16px;font-style:italic;color:#5b4a3a;font-size:14px}\n.hero .meta{font-size:12px;color:#7a6a58;text-transform:uppercase;letter-spacing:.12em}\n.hero .meta div{margin-bottom:8px}\n.section{padding:56px 24px;max-width:1100px;margin:0 auto}\n.section h2{font-size:26px;margin:0 0 8px;border-bottom:1px solid #b9d8c4;padding-bottom:8px;display:inline-block}\n.section .sub{color:#7a6a58;font-size:14px;margin:0 0 32px}\n.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}\n.cols3 h3{font-size:15px;margin:0 0 8px;color:#2a1f17}\n.cols3 p{font-size:14px;color:#5b4a3a;margin:0}\n.plans{display:flex;flex-direction:column;gap:28px;margin-top:24px}\n.plan{padding:28px 24px;border-top:1px solid #d8cdb8}\n.plan.recommended{background:#eef6f1}\n.plan .row{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}\n.plan h3{margin:0;font-size:22px}\n.plan .price{font-size:20px;color:#2a1f17;font-weight:700}\n.plan .annual{font-size:13px;color:#5b4a3a}\n.plan ul{list-style:none;padding:16px 0 0;margin:0;font-size:14px}\n.plan ul li{padding:6px 0;border-bottom:1px dashed #d8cdb8;color:#3a2e22}\n.plan ul li:last-child{border-bottom:none}\n.plan .tag{display:inline-block;font-size:11px;letter-spacing:.1em;padding:2px 8px;background:#2a1f17;color:#b9d8c4;text-transform:uppercase}\n.faq details{padding:14px 0;border-top:1px solid #d8cdb8}\n.faq details:last-of-type{border-bottom:1px solid #d8cdb8}\n.faq summary{cursor:pointer;font-size:15px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center}\n.faq summary::after{content:\"+\";color:#7a6a58;font-weight:400}\n.faq details[open] summary::after{content:\"−\"}\n.faq p{margin:12px 0 0;font-size:14px;color:#3a2e22}\n.faq h3{font-size:14px;text-transform:uppercase;letter-spacing:.12em;color:#7a6a58;margin:32px 0 8px}\n.usage ol{padding-left:20px;font-size:14px;color:#3a2e22}\n.usage ol li{margin-bottom:10px}\n.footer{padding:32px 24px;font-size:12px;color:#7a6a58;text-align:center;border-top:1px solid #d8cdb8;margin-top:48px}\n@media(max-width:720px){\n.hero .grid,.cols3{grid-template-columns:1fr}\n.hero h1{font-size:32px}\n}\n</style><div class=\"nav\"><span>可莉云 / 文档</span><span>说明 · 套餐 · 问答</span></div>\n<main>\n<section class=\"hero\">\n<div class=\"grid\">\n<div>\n<div class=\"meta\">NO. 1218 · 节点接入说明</div>\n<h1>可莉云节点与流量服务说明</h1>\n<p class=\"lede\">本页用于说明可莉云所提供的按月或按年订阅式节点接入服务的范围、设备上限、流量额度与配套支持。内容按使用顺序逐项展开，便于订阅前后查阅。</p>\n<p class=\"lede\">服务以流量配额与并发设备数为计量单位，分为基础版、旗舰版与团队版三档；下文将逐一列出各项权益与限制。</p>\n</div>\n<div class=\"quote\">“以流量计费、以设备计数、按月结算”——这是本页希望传达的三条最基本的事实。</div>\n<div class=\"meta\">\n<div>计费单位：月 / 年</div>\n<div>并发设备：3 / 5 / 20</div>\n<div>支持形式：工单</div>\n</div>\n</div>\n</section>\n\n<section class=\"section usage\">\n<h2>使用说明</h2>\n<p class=\"sub\">以下步骤描述从订阅到日常使用的一般流程，不涉及具体客户端名称。</p>\n<ol>\n<li>选择套餐并完成订阅，系统会按所选周期生成相应的流量额度与设备配额。</li>\n<li>在账户后台获取节点信息与配置参数，记录订阅地址、端口及加密方式三项内容。</li>\n<li>在自有设备上导入上述配置，设备数量不得超过所选套餐规定的并发上限。</li>\n<li>连接后留意流量计费面板，额度耗尽前可手动续费或切换至下一计费周期。</li>\n<li>遇到连接异常或解锁问题时，整理报错时间、节点标识与设备系统版本后提交工单。</li>\n</ol>\n</section>\n\n<section class=\"section\">\n<h2>套餐权益</h2>\n<p class=\"sub\">三档套餐在流量、设备与支持层级上依次递增，差异详见下表。</p>\n<div class=\"plans\">\n<article class=\"plan\">\n<div class=\"row\">\n<h3>基础版</h3>\n<div>\n<div class=\"price\">¥15 / 月</div>\n<div class=\"annual\">按年付仅需 ¥150 / 年</div>\n</div>\n</div>\n<ul>\n<li>每月 100GB 极速流量</li>\n<li>支持 3 台设备同时在线</li>\n<li>解锁基础流媒体</li>\n<li>普通线路节点池</li>\n</ul>\n</article>\n<article class=\"plan recommended\">\n<div class=\"row\">\n<h3>旗舰版 <span class=\"tag\">推荐</span></h3>\n<div>\n<div class=\"price\">¥35 / 月</div>\n<div class=\"annual\">按年付仅需 ¥350 / 年</div>\n</div>\n</div>\n<ul>\n<li>每月 300GB 极速流量</li>\n<li>支持 5 台设备同时在线</li>\n<li>全节点原生流媒体解锁</li>\n<li>IPLC 专线游戏加速优化</li>\n<li>7×24 优先工单支持</li>\n</ul>\n</article>\n<article class=\"plan\">\n<div class=\"row\">\n<h3>团队版</h3>\n<div>\n<div class=\"price\">¥85 / 月</div>\n<div class=\"annual\">按年付仅需 ¥850 / 年</div>\n</div>\n</div>\n<ul>\n<li>每月 1000GB 极速流量</li>\n<li>支持 20 台设备同时在线</li>\n<li>VIP 专属高带宽节点</li>\n<li>支持企业定制路由</li>\n<li>专属客户经理服务</li>\n</ul>\n</article>\n</div>\n</section>\n\n<section class=\"section\">\n<h2>服务边界</h2>\n<p class=\"sub\">以下事项属于本页需要明确告知的范围。</p>\n<div class=\"cols3\">\n<div>\n<h3>流量计量</h3>\n<p>所有套餐均按自然月统计上行与下行之和，月末未用完部分不结转。</p>\n</div>\n<div>\n<h3>设备识别</h3>\n<p>并发设备数依连接指纹判定，同一账号超过上限时新连接会被拒绝。</p>\n</div>\n<div>\n<h3>节点维护</h3>\n<p>线路会按需进行调整，调整期间可能出现短暂不可用，以工单通告为准。</p>\n</div>\n</div>\n</section>\n\n<section class=\"section faq\">\n<h2>常见问题</h2>\n<p class=\"sub\">下列问答汇总订阅前后的高频疑问，按主题分组。</p>\n\n<h3>关于订阅</h3>\n<details>\n<summary>基础版、旗舰版与团队版应如何选择？</summary>\n<p>若为单人或双人日常使用，基础版的 100GB 流量与 3 台设备已能满足需求；若同时需要流媒体与游戏场景的稳定连接，建议选择旗舰版；若为多人共用或小团队办公，请直接选择团队版以获得 20 台设备上限与专属客户经理。</p>\n</details>\n<details>\n<summary>按月付与按年付之间的差额如何计算？</summary>\n<p>按年付价格相当于月付价格的十倍总额，差额部分作为长期订阅的让利；中途切换周期时，已支付部分按比例折算。</p>\n</details>\n<details>\n<summary>订阅后可以升级或降级套餐吗？</summary>\n<p>支持在同一账户内升级或降级，变更自下一个计费周期生效；升级时即时生效并按剩余天数补差价。</p>\n</details>\n\n<h3>关于流量与设备</h3>\n<details>\n<summary>每月流量用尽后会怎样？</summary>\n<p>系统会暂停节点连接，已配置的设备在流量恢复前无法继续传输数据；可以购买流量加油包或等待下一周期。</p>\n</details>\n<details>\n<summary>并发设备数是按机型还是按连接数计算？</summary>\n<p>按活跃连接数计算。一台设备若同时建立多个连接，将占用多份配额，请合理规划。</p>\n</details>\n<details>\n<summary>为什么同一账号在不同设备上反复掉线？</summary>\n<p>通常是因为并发连接超过了套餐上限。请在后台查看当前在线设备列表，移除闲置连接后再尝试。</p>\n</details>\n\n<h3>关于支持与售后</h3>\n<details>\n<summary>工单的响应时间是多久？</summary>\n<p>普通工单在工作时间排队处理；旗舰版与团队版的工单进入优先队列，响应时间会显著短于基础版。</p>\n</details>\n<details>\n<summary>可以申请发票或对公转账吗？</summary>\n<p>团队版支持开具正规发票与对公转账，基础版与旗舰版默认仅提供电子收据，如有特殊需求请通过工单说明。</p>\n</details>\n<details>\n<summary>是否支持退款？</summary>\n<p>订阅生效 24 小时内若节点整体不可用，可申请按未使用天数比例退款；其他情况以工单评估结果为准。</p>\n</details>\n</section>\n</main>\n<div class=\"footer\">可莉云 · 本页内容为服务说明，不构成任何额外承诺。</div>",
+          "hash": "3e6615fe035071724b2b03c388e7899622faad646023df2f6680dd219e932331",
+          "seo": {
+            "title": "可莉云 — 节点与流量服务说明",
+            "keywords": "可莉云,网络节点,流量套餐,设备接入,流媒体解锁,工单支持",
+            "description": "可莉云是一项按流量计费的节点接入服务，提供基础版、旗舰版与团队版三档套餐，本页说明其权益、设备上限与常见问题。"
+          },
+          "provider": "grok",
+          "model": "MiniMax-M3",
+          "design": {
+            "no": "1218",
+            "hero": "3 杂志式多栏网格配引言",
+            "palette": "9 深棕配薄荷",
+            "nav": "1 顶部细横条",
+            "card": "1 无边框仅靠留白分隔",
+            "plans_view": "4 单列大卡依次堆叠",
+            "faq_view": "4 details 折叠",
+            "tone": "1 冷静克制的说明书口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "nnhfqfx.cn",
+    "host": "p-b3e3e46dfd.nnhfqfx.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "574debe8931a2dada9e37f58f8d8956775569c139abdddcf57ef2d042e159971",
+    "sitemap.xml": "e5ab92c0b21882bb337ff20aacfc6fb390aa7f720769c0589bf7004544ac2a27",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "603fadc3140fbd0ee62ebfed06fcf938424b9cae5c8286d933ba66b176cb3d01",
+    "robots.txt": "7beb6fc63a74f7142372e79906a244e3f906552d3f6f3bc1f1da9e8e6647dec3",
+    "a07f2f2e3310b27dd8b0f52705ab1b89.txt": "7e07c22e96093a2f69741062668cdbc05cfb9e91353eb2ef74d01e678a65e7c1"
+  },
+  "revision": "ee76ad88cd80b4964a4a3e5cb3567bd518cb8ba4413cfc76305a2f0222e4573d"
+}
